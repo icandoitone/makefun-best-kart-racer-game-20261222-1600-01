@@ -1,0 +1,1 @@
+{"description":"Saffron Sprint — Spice Market Grand Prix, an original kart racer for make.fun","license":"MIT","name":"saffron-sprint","private":true,"scripts":{"hand-in":"node main.ts","start":"node serve.ts"},"type":"module","version":"1.0.0"}
